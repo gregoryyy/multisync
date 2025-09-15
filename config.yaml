@@ -1,0 +1,4 @@
+accounts:
+  - name: personal
+    local_path: "/Users/yourname/Drive-Personal"
+    export_google_docs: true
